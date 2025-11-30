@@ -1,0 +1,6 @@
+﻿Key,Environment,Type,Value,Description
+SMC.SFTP_HOST,Default,String,"""hackathonpostorage.blob.core.windows.net""",
+SMC.SFTP_USERNAME,Default,String,"""hackathonpostorage.inboundpo.erpserviceaccount""",
+SMC.ERP_API_BASE_URL,Default,String,"""https://smc-cloudprod-agent.frendsapp.com/api/smc/erp/v6.1""",
+SMC.TEMP_FOLDER,Default,String,"""smc_temp""",
+SMC.SFTP_FOLDER,Default,String,"""/inbound/""",
